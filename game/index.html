@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Strideline FC</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #0b1318;
+      font-family: "Trebuchet MS", "Segoe UI", system-ui, -apple-system, sans-serif;
+    }
+    #stage {
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at 50% 45%, #16262f 0%, #091015 80%);
+    }
+    #pitch-canvas {
+      display: block;
+      max-width: 100vw;
+      max-height: 100vh;
+      aspect-ratio: 16 / 9;
+      box-shadow: 0 22px 60px rgba(0, 0, 0, 0.65);
+      cursor: crosshair;
+      background: #0d1814;
+    }
+  </style>
+</head>
+<body>
+  <div id="stage">
+    <canvas id="pitch-canvas" width="1280" height="720" aria-label="Strideline FC soccer pitch"></canvas>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
